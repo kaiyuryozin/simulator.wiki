@@ -56,7 +56,71 @@ nvidiaドライバが正しくインストールされているかどうかを�
     |    0     17936      G   ...-token=5299D28BAAD9F3087B25687A764851BB   103MiB |
     +-----------------------------------------------------------------------------+
 ```
+nvidia-dockerのインストール手順は、公式レポで入手できます。
+
+**Building LGSVL Autoware Docker image**  
+
+クローニングにはGit LFSをインストールする必要があります。 Git LFSをまだインストールしていない場合は、以下の手順に従ってください。  
+
+このリポジトリをホームディレクトリにクローンし、lgsvl_developブランチをチェックアウトしてください：  
+
+```
+$ git clone --recurse-submodules git@github.com:lgsvl/autoware.git -b lgsvl_develop
+```
+Dockerイメージを作成します。 これには時間がかかるはずです。
+```
+$ cd autoware/docker/generic
+$ ./build.sh kinetic
+```
+これで、autoware-kineticという名前のDockerイメージが作成されます。  
+
+また、LGSVLのautoware-dataリポジトリが必要です。このリポジトリには、シミュレータで実行するためのマップファイルと起動スクリプトが含まれています。 このリポジトリはGit LFSも使用します。  
+
+autoware-dataリポジトリをクローンします：  
+```
+$ mkdir ~/shared_dir && cd ~/shared_dir
+$ git clone git@github.com:lgsvl/autoware-data.git
+```
+Dockerコンテナを起動し、Autowareを実行する準備が整いました。 コンテナを起動します。  
+```
+$ cd ~/autoware/docker/generic
+$ ./run.sh kinetic
+```
+これで、ユーザ名autowareでコンテナにログインする必要があります。  
 
   ### 　Simulator Installation
+
+ここのシミュレータGithubページの指示に従ってください。
+
 ## Launching Autoware alongside Simulator
+
+Autowareを起動するには、前のセクションで説明したように、まずDockerコンテナを起動します。
+
+コンテナの内部で、Autoware：
+```
+utoware@[MY_DESKTOP]:~$ cd ~/autoware/ros
+autoware@[MY_DESKTOP]:~$ ./run
+```
+ランタイムマネージャ用のGUIと同様に、いくつかの端末が開きます。 ランタイムマネージャで、「クイックスタート」タブをクリックし、〜/ shared_dir/autoware-data/my_launchから次の起動ファイルを読み込み、各テキストボックスの右側にある「Ref」をクリックします。 
+
+![](https://github.com/lgsvl/Autoware/raw/lgsvl_develop/docs/images/readme-runtime-manager.png)   
+
+[マップ]をクリックして、HDマップに関する起動ファイルを読み込みます。 正常に読み込まれると、「参照」ボタンの右側に「OK」が表示されます。 その後、 "Sensing"をクリックすると、rosbridgeが起動します。
+
+LG SVLシミュレータを実行し、ロボットの "SanFrancisco"マップと "XE_Rigged-autoware"を選択します。 "my_sensing_simulator.launch"がロードされた後、シミュレータは "Connected"と表示され、シミュレータがrosbridgeサーバとの接続を確立したことを示します。
+
+![](https://github.com/lgsvl/Autoware/raw/lgsvl_develop/docs/images/readme-simulator.png)  
+
+
+769/5000
+「実行」をクリックすると、サンフランシスコの通りに車両が表示されます。 左側で、[Enable GPS]と[Enable LIDAR]のチェックボックスをオンにします。
+
+Autoware Runtime Managerで、他の起動ファイルのロードを続けます。「Localization」をクリックし、「Ref」の右側に表示されるまで待ちます。 「検出」、「ミッションプランニング」、「モーションプランニング」の順にクリックします。
+
+その後、 "Rviz"をクリックしてRvizを起動します。マップ内の車両のベクトル地図と位置が表示されます。
+
+車両のドライブを見るには、Rvizの「2D Nav Goal」をクリックし、目的地点をクリックして実行可能な方向（走行レーンの方向）にわずかにドラッグして、目的地のポーズをプランナに与えます。 車両は経路を計画し、目的地に向かって走行を開始する必要があります。
+
 ## Copyright and License
+
+This software contains code licensed as described in LICENSE.
