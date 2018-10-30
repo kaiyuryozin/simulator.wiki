@@ -9,3 +9,9 @@ Welcome to the simulator wiki!
 シミュレータのビルド手順に従って、Apolloでシミュレータを使用するには、Apolloフォークのガイドに従ってください。
 
 Autowareでシミュレータを使用するには、シミュレータを作成し、Autowareフォークのガイドに従ってください。
+
+## Video
+
+## Build
+
+## Copyright and License
