@@ -24,11 +24,16 @@ Autowareは、rosbridge_suiteを使用してシミュレータと通信します
 * Linux operating system
 * Nvidia graphics card
   ### 　Docker image setup
-Autowareを実行するには、Dockerコンテナを使用することをお勧めします。 現在、Dockerハブに画像を提供していないため、Docker画像を最初に手動で構築する必要があります。
-**Installing Docker CE**
-Docker CEをインストールするには、公式ドキュメントを参照してください。 また、インストール後の手順を追うことをお勧めします。
-**Installing Nvidia Docker**
-nvidia-dockerをインストールする前に、適切なNvidiaドライバがインストールされていることを確認してください。 nvidiaドライバが正しくインストールされているかどうかをテストするには、端末にnvidia-smiと入力します。 ドライバが正しくインストールされている場合は、次のような出力が表示されます。
+
+Autowareを実行するには、Dockerコンテナを使用することをお勧めします。 現在、Dockerハブに画像を提供していないため、Docker画像を最初に手動で構築する必要があります。  
+
+**Installing Docker CE**  
+Docker CEをインストールするには、公式ドキュメントを参照してください。 また、インストール後の手順を追うことをお勧めします。  
+
+**Installing Nvidia Docker**  
+nvidia-dockerをインストールする前に、適切なNvidiaドライバがインストールされていることを確認してください。   
+nvidiaドライバが正しくインストールされているかどうかをテストするには、端末にnvidia-smiと入力します。  
+ドライバが正しくインストールされている場合は、次のような出力が表示されます。
 ```
 +-----------------------------------------------------------------------------+
     | NVIDIA-SMI 390.87                 Driver Version: 390.87                    |
