@@ -111,8 +111,6 @@ LG SVLシミュレータを実行し、ロボットの "SanFrancisco"マップ�
 
 ![](https://github.com/lgsvl/Autoware/raw/lgsvl_develop/docs/images/readme-simulator.png)  
 
-
-769/5000
 「実行」をクリックすると、サンフランシスコの通りに車両が表示されます。 左側で、[Enable GPS]と[Enable LIDAR]のチェックボックスをオンにします。
 
 Autoware Runtime Managerで、他の起動ファイルのロードを続けます。「Localization」をクリックし、「Ref」の右側に表示されるまで待ちます。 「検出」、「ミッションプランニング」、「モーションプランニング」の順にクリックします。
