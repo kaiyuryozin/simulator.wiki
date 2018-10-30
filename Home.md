@@ -18,15 +18,43 @@ Welcome to the simulator wiki!
 
 ## Build
 
-Ubuntuホストのためのステップを構築する：  
+**Ubuntuホストのためのステップを構築する：**  
 
-1. Install Unity 2018.2.4f1: https://beta.unity3d.com/download/fe703c5165de/public_download.html
+1. Install Unity 2018.2.4f1: [https://beta.unity3d.com/download/fe703c5165de/public_download.html](https://beta.unity3d.com/download/fe703c5165de/public_download.html)
+
+**install into the /opt/Unity folder:**  
+
+```
+chmod +x ~/Downloads/UnitySetup-2018.2.4f1
+ ./UnitySetup-2018.2.4f1 --unattended --install-location=/opt/Unity --components=Unity,Windows-Mono
+```
+Unityを実行し、それがアクティブになっていることを確認してください。
 
 1. Make sure you have git-lfs installed before cloning this repository.
 
+**run Unity and make sure it's activated**
+
 1. Clone simulator from GitHub:
+```
+ git clone https://github.com/lgsvl/simulator.git
+```
 
 1. Run build:
+```
+ mkdir build
+ /opt/Unity/Editor/Unity \
+    -batchmode \
+    -nographics \
+    -silent-crashes \
+    -quit \
+    -buildDestination ./build/simulator \
+    -buildTarget Linux64 \
+    -executeMethod BuildScript.Build \
+    -projectPath . \
+    -logFile /dev/stdout
+```
+
+**Test simulator:**
 
 1. Run rosbridge:
 
