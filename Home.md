@@ -22,7 +22,8 @@ Welcome to the simulator wiki!
 
 1. Install Unity 2018.2.4f1: [https://beta.unity3d.com/download/fe703c5165de/public_download.html](https://beta.unity3d.com/download/fe703c5165de/public_download.html)
 
-**install into the /opt/Unity folder:**  
+install into the /opt/Unity folder:
+
 
 ```
 chmod +x ~/Downloads/UnitySetup-2018.2.4f1
@@ -30,16 +31,16 @@ chmod +x ~/Downloads/UnitySetup-2018.2.4f1
 ```
 Unityを実行し、それがアクティブになっていることを確認してください。
 
-1. Make sure you have git-lfs installed before cloning this repository.
+2. Make sure you have [git-lfs](https://git-lfs.github.com/) installed before cloning this repository.
 
-**run Unity and make sure it's activated**
+run Unity and make sure it's activated
 
-1. Clone simulator from GitHub:
+3. Clone simulator from GitHub:
 ```
  git clone https://github.com/lgsvl/simulator.git
 ```
 
-1. Run build:
+4. Run build:
 ```
  mkdir build
  /opt/Unity/Editor/Unity \
@@ -56,11 +57,11 @@ Unityを実行し、それがアクティブになっていることを確認し
 
 **Test simulator:**
 
-1. Run rosbridge:
+5. Run rosbridge:
 
-1. ビルド/シミュレータからシミュレータを起動するロボットとしてマップから "Duckiebot-duckietown-ros1"として "Free Roaming" - > "DuckieDowntown"を選択し、接続されていることを確認して "RUN"をクリックする - 実行中であることを確認して、
+6. ビルド/シミュレータからシミュレータを起動するロボットとしてマップから "Duckiebot-duckietown-ros1"として "Free Roaming" - > "DuckieDowntown"を選択し、接続されていることを確認して "RUN"をクリックする - 実行中であることを確認して、
 
-1. rvizまたはrqt_image_viewを実行し、トピック "/ simulator / camera_node / image / compressed"のイメージを参照してください。
+7. rvizまたはrqt_image_viewを実行し、トピック "/ simulator / camera_node / image / compressed"のイメージを参照してください。
 
 ## Copyright and License
 
