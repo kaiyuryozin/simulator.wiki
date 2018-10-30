@@ -22,7 +22,7 @@ Welcome to the simulator wiki!
 
 1. Install Unity 2018.2.4f1: [https://beta.unity3d.com/download/fe703c5165de/public_download.html](https://beta.unity3d.com/download/fe703c5165de/public_download.html)
 
-install into the /opt/Unity folder:
+**install into the /opt/Unity folder:**
 
 
 ```
@@ -33,7 +33,7 @@ Unityを実行し、それがアクティブになっていることを確認し
 
 2. Make sure you have [git-lfs](https://git-lfs.github.com/) installed before cloning this repository.
 
-run Unity and make sure it's activated
+**run Unity and make sure it's activated**
 
 3. Clone simulator from GitHub:
 ```
