@@ -24,6 +24,9 @@
   * 現在のバージョンのApolloでは、VoltaおよびTuringのアーキテクチャ（Titan VおよびRTX 2080 GPUを含む）はサポートされていません。
 ## [Setup]()  
   ### [Docker]()  
+* Installing Docker CE
+* Installing Nvidia Docker
+* Pulling LGSVL Docker image
   ### [Cloning the Repository]()  
   ### [Building Apollo and Rosbridge]()  
 ## [Launching Apollo Alongside the Simulator]()  
