@@ -45,11 +45,11 @@ Unity Editorを開き、インストールされている場所に移動してUn
 
 ![](https://github.com/lgsvl/simulator/raw/master/Docs/images/readme-editor-menu.png)  
 
-## Build standalone executable
+### [Build standalone executable](https://github.com/lgsvl/simulator#build-standalone-executable)
 
 Unity Editorで実行しないでスタンドアローンの実行可能ファイルを自分でビルドしたい場合は、[こちらの手順](https://github.com/lgsvl/simulator/blob/master/Docs/build-instructions.md)に従ってください。
 
-## Simulator Instructions
+## [Simulator Instructions](https://github.com/lgsvl/simulator#simulator-instructions)
 
 * シミュレータを起動すると、メインメニューが表示されます。 現在、フリーローミングモードのみがサポートされています。 [無料ローミング]をクリックします。
 * 適切な地図と車両を選択します。 標準設定の場合は、地図の場合は「SanFrancisco」を選択し、ロボットの場合は「XE_Rigged-apollo」を選択します。 AutowareまたはApolloと接続する場合は、シミュレータがrosbridgeとの接続を確立していることを確認してください。 「実行」をクリックして開始します。 rosbridgeとの確立された接続がない場合、プログラムは実行を許可しません。 これを回避してシミュレータ環境をテストするには、Shiftキーを押しながら[実行]をクリックします。
@@ -58,14 +58,14 @@ Unity Editorで実行しないでスタンドアローンの実行可能ファ�
 
 ![](https://github.com/lgsvl/simulator/blob/master/Docs/images/readme-simulator.png)  
 
-### Guide to simulator functionality
+### [Guide to simulator functionality](https://github.com/lgsvl/simulator#guide-to-simulator-functionality)
 
 [ここ](ここで、現在利用可能な機能と、シミュレータを使用するためのキーボードショートカットのガイドをご覧ください。)で、現在利用可能な機能と、シミュレータを使用するためのキーボードショートカットのガイドをご覧ください。  
 
-## Contact
+## [Contact](https://github.com/lgsvl/simulator#contact)
 Please feel free to provide feedback or ask questions by creating a Github issue. For inquiries about collaboration, please email Dmitry Zelenkovsky at dmitry.zelenkovsky@lge.com.
 
-## Copyright and License
+## [Copyright and License](https://github.com/lgsvl/simulator#copyright-and-license)
 Copyright (c) 2018 LG Electronics, Inc.
 
 This software contains code licensed as described in LICENSE.
