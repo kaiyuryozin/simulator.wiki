@@ -60,7 +60,7 @@ Unity Editorで実行しないでスタンドアローンの実行可能ファ�
 
 ### [Guide to simulator functionality](https://github.com/lgsvl/simulator#guide-to-simulator-functionality)
 
-[ここ](ここで、現在利用可能な機能と、シミュレータを使用するためのキーボードショートカットのガイドをご覧ください。)で、現在利用可能な機能と、シミュレータを使用するためのキーボードショートカットのガイドをご覧ください。  
+[ここ](https://github.com/lgsvl/simulator/blob/master/Docs/keyboard-shortcuts.md)で、現在利用可能な機能と、シミュレータを使用するためのキーボードショートカットのガイドをご覧ください。  
 
 ## [Contact](https://github.com/lgsvl/simulator#contact)
 Please feel free to provide feedback or ask questions by creating a Github issue. For inquiries about collaboration, please email Dmitry Zelenkovsky at dmitry.zelenkovsky@lge.com.
