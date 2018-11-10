@@ -10,7 +10,7 @@
 * [Launching Autoware alongside Simulator]()  
 * [Copyright and License]()  
 
-## General
+## [General](https://github.com/lgsvl/simulator#getting-started)
 　このリポジトリは、ROSベースのオープンソースソフトウェアAutowareのフォークです。 これには、LG Silicon Valley LabのAutonomous Driving Simulatorで実行できるように、Autowareの上にさまざまな修正と変更が含まれています。
 
 Autowareのこのフォークは現在、Autowareリリース1.7（commit a5c516）でリベースされています。
@@ -19,7 +19,7 @@ LGSVLシミュレータでAutowareを実行するには、カスタムDockerイ�
 
 Autowareは、rosbridge_suiteを使用してシミュレータと通信します。これは、ROSパブリッシャ/サブスクライバとのJSONインターフェイスを提供します。
 
-## Setup
+## [Setup]()
   ### 　Requirements
 * Linux operating system
 * Nvidia graphics card
