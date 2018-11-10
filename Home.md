@@ -43,4 +43,30 @@ Unity Editorを開き、インストールされている場所に移動してUn
 
 1. シミュレータを実行します。 [プロジェクト]パネルの左下にある[資産] - > [シーン]にナビゲートします。 次に、 "メニュー"（その隣にあるUnityアイコン付き）をダブルクリックしてシーンをロードします。 エディタの上部にある[再生]ボタンをクリックして、シミュレータを起動します。
 
-![](https://github.com/lgsvl/simulator/raw/master/Docs/images/readme-editor-menu.png)
+![](https://github.com/lgsvl/simulator/raw/master/Docs/images/readme-editor-menu.png)  
+
+## Build standalone executable
+
+Unity Editorで実行しないでスタンドアローンの実行可能ファイルを自分でビルドしたい場合は、[こちらの手順](https://github.com/lgsvl/simulator/blob/master/Docs/build-instructions.md)に従ってください。
+
+## Simulator Instructions
+
+* シミュレータを起動すると、メインメニューが表示されます。 現在、フリーローミングモードのみがサポートされています。 [無料ローミング]をクリックします。
+* 適切な地図と車両を選択します。 標準設定の場合は、地図の場合は「SanFrancisco」を選択し、ロボットの場合は「XE_Rigged-apollo」を選択します。 AutowareまたはApolloと接続する場合は、シミュレータがrosbridgeとの接続を確立していることを確認してください。 「実行」をクリックして開始します。 rosbridgeとの確立された接続がない場合、プログラムは実行を許可しません。 これを回避してシミュレータ環境をテストするには、Shiftキーを押しながら[実行]をクリックします。
+* 車両/ロボットは、選択されたマップ環境の内部にスポーンする必要があります。 現在のキーボードショートカットとコントロールのすべての説明については、[ここをクリック](https://github.com/lgsvl/simulator/blob/master/Docs/keyboard-shortcuts.md)してください。
+* シミュレータを使用してプラットフォームを実行する手順については、それぞれの[Autoware](https://github.com/lgsvl/Autoware)および[Apollo](https://github.com/lgsvl/apollo)リポジトリのガイドに従ってください。   
+
+![](https://github.com/lgsvl/simulator/blob/master/Docs/images/readme-simulator.png)  
+
+### Guide to simulator functionality
+
+[ここ](ここで、現在利用可能な機能と、シミュレータを使用するためのキーボードショートカットのガイドをご覧ください。)で、現在利用可能な機能と、シミュレータを使用するためのキーボードショートカットのガイドをご覧ください。  
+
+## Contact
+Please feel free to provide feedback or ask questions by creating a Github issue. For inquiries about collaboration, please email Dmitry Zelenkovsky at dmitry.zelenkovsky@lge.com.
+
+## Copyright and License
+Copyright (c) 2018 LG Electronics, Inc.
+
+This software contains code licensed as described in LICENSE.
+
