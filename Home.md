@@ -1,70 +1,46 @@
 Welcome to the simulator wiki!
 
-# A ROS/ROS2 Multi-robot Simulator for Autonomous Vehicles
+# [A ROS/ROS2 Multi-robot Simulator for Autonomous Vehicles](https://github.com/lgsvl/simulator#a-rosros2-multi-robot-simulator-for-autonomous-vehicles)
 
-## Summary
+## [Introduction](https://github.com/lgsvl/simulator#introduction)
 
 　自律型車両開発者用のUnityベースのマルチロボットシミュレータを紹介します。 私たちは、自律型車両アルゴリズムのテストに集中したい開発者のニーズを満たすことができるオープンソースのすぐに使えるソリューションを提供しています。 現在、MIT DuckieTown、[Autoware](https://github.com/lgsvl/Autoware)、[Apollo](https://github.com/lgsvl/apollo)プラットフォームと統合されており、HDマップを生成し、カスタム統合をほとんど必要とせずにシステム全体のテストと検証にすぐに使用できます。 私たちは、オープンソーシングによるロボティクスと自律型車両開発者の間の共同体を構築したいと考えています。
 
 * [シミュレータのビルド手順](https://github.com/lgsvl/simulator#build)に従って、Apolloでシミュレータを使用するには、[Apolloフォーク](https://github.com/lgsvl/apollo)のガイドに従ってください。
 * Autowareでシミュレータを使用するには、シミュレータを作成し、[Autowareフォーク](https://github.com/lgsvl/Autoware)のガイドに従ってください。
 
-## Video
+## [Video](https://github.com/lgsvl/simulator#video)
 
 ![[https://youtu.be/NgW1P75wiuA](https://youtu.be/NgW1P75wiuA)
 ](https://camo.githubusercontent.com/b70b42acb88de95d12011ef51c934cbeb89907c2/687474703a2f2f696d672e796f75747562652e636f6d2f76692f7543614f7a725a38776c732f302e6a7067)
 
 [https://youtu.be/NgW1P75wiuA](https://youtu.be/NgW1P75wiuA)
 
-## Build
+## [Getting Started](https://github.com/lgsvl/simulator#getting-started)
 
-**Ubuntuホストのためのステップを構築する：**  
+妥当なパフォーマンスとフレームレート（知覚に関連するタスク用）でシミュレータを実行するには、高性能のデスクトップが必要です。 以下は、シミュレータを高品質で実行するための推奨システムです。 私たちは現在、より良い経験のためにパフォーマンスの改善に取り組んでいます..
 
-1. Install Unity 2018.2.4f1: [https://beta.unity3d.com/download/fe703c5165de/public_download.html](https://beta.unity3d.com/download/fe703c5165de/public_download.html)
+### [Recommended system:]()
 
-**install into the /opt/Unity folder:**
+* 4 GHz Dual core CPU
+* Nvidia GTX 1080
+* Windows 10 64 Bit  
 
+シミュレータの実行を開始する最も簡単な方法は、Unityでプロジェクトとして開き、Unity Editor内で実行することです。 それ以外の場合は、Unityプロジェクトをスタンドアロンの実行可能ファイルに構築できます。 現在、Windowsでシミュレータを実行すると、Linuxで実行するよりもパフォーマンスが向上します。
 
-```
-chmod +x ~/Downloads/UnitySetup-2018.2.4f1
- ./UnitySetup-2018.2.4f1 --unattended --install-location=/opt/Unity --components=Unity,Windows-Mono
-```
-Unityを実行し、それがアクティブになっていることを確認してください。
+### [Steps for starting simulator in Unity Editor](https://github.com/lgsvl/simulator#steps-for-starting-simulator-in-unity-editor)
 
-2. Make sure you have [git-lfs](https://git-lfs.github.com/) installed before cloning this repository.
+1. Unity 2018.2.4をインストールします。   
+Windowsのリンク：https://unity3d.com/get-unity/download/archive
+Linuxのリンク（2018.2.4f1）：https://beta.unity3d.com/download/fe703c5165de/public_download.html
 
-**run Unity and make sure it's activated**
+1. Git LFSをインストールします（これはgit lfs installと同じくらい簡単です）。 このリポジトリにはいくつかの大きなファイルが含まれているので、Git LFSでクローン/アップロードを高速化します。 これはプロジェクトを複製するための要件であり、リポジトリがなければ適切に設定することはできません。
 
-3. Clone simulator from GitHub:
-```
- git clone https://github.com/lgsvl/simulator.git
-```
+1. Githubからこのリポジトリをクローン：   git clone https://github.com/lgsvl/simulator.git
+Unity Editorを開き、インストールされている場所に移動してUnity実行可能ファイルを起動します。
 
-4. Run build:
-```
- mkdir build
- /opt/Unity/Editor/Unity \
-    -batchmode \
-    -nographics \
-    -silent-crashes \
-    -quit \
-    -buildDestination ./build/simulator \
-    -buildTarget Linux64 \
-    -executeMethod BuildScript.Build \
-    -projectPath . \
-    -logFile /dev/stdout
-```
+1. 手順3でクローン作成したシミュレータプロジェクトを、シミュレータフォルダを選択して開きます。
 
-**Test simulator:**
+1. シミュレータを実行します。 [プロジェクト]パネルの左下にある[資産] - > [シーン]にナビゲートします。 次に、 "メニュー"（その隣にあるUnityアイコン付き）をダブルクリックしてシーンをロードします。 エディタの上部にある[再生]ボタンをクリックして、シミュレータを起動します。
 
-5. Run rosbridge:
-
-6. ビルド/シミュレータからシミュレータを起動するロボットとしてマップから "Duckiebot-duckietown-ros1"として "Free Roaming" - > "DuckieDowntown"を選択し、接続されていることを確認して "RUN"をクリックする - 実行中であることを確認して、
-
-7. rvizまたはrqt_image_viewを実行し、トピック "/ simulator / camera_node / image / compressed"のイメージを参照してください。
-
-## Copyright and License
-
-Copyright (c) 2018 LG Electronics, Inc.
-
-This software contains code licensed as described in LICENSE.
+![](https://github.com/lgsvl/simulator/raw/master/Docs/images/readme-editor-menu.png)
