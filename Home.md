@@ -4,7 +4,7 @@ Welcome to the simulator wiki!
 
 ## [Introduction](https://github.com/lgsvl/simulator#introduction)
 
-　自律型車両開発者用のUnityベースのマルチロボットシミュレータを紹介します。 私たちは、自律型車両アルゴリズムのテストに集中したい開発者のニーズを満たすことができるオープンソースのすぐに使えるソリューションを提供しています。 現在、MIT DuckieTown、[Autoware](https://github.com/lgsvl/Autoware)、[Apollo](https://github.com/lgsvl/apollo)プラットフォームと統合されており、HDマップを生成し、カスタム統合をほとんど必要とせずにシステム全体のテストと検証にすぐに使用できます。 私たちは、オープンソーシングによるロボティクスと自律型車両開発者の間の共同体を構築したいと考えています。
+　自律型車両開発者用のUnityベースのマルチロボットシミュレータを紹介します。 私たちは、自律型車両アルゴリズムのテストに集中したい開発者のニーズを満たすことができるオープンソースのすぐに使えるソリューションを提供しています。 現在、[MIT DuckieTown](https://github.com/lgsvl/duckietown2)、[Autoware](https://github.com/lgsvl/Autoware)、[Apollo](https://github.com/lgsvl/apollo)プラットフォームと統合されており、HDマップを生成し、カスタム統合をほとんど必要とせずにシステム全体のテストと検証にすぐに使用できます。 私たちは、オープンソーシングによるロボティクスと自律型車両開発者の間の共同体を構築したいと考えています。
 
 * [シミュレータのビルド手順](https://github.com/lgsvl/simulator#build)に従って、Apolloでシミュレータを使用するには、[Apolloフォーク](https://github.com/lgsvl/apollo)のガイドに従ってください。
 * Autowareでシミュレータを使用するには、シミュレータを作成し、[Autowareフォーク](https://github.com/lgsvl/Autoware)のガイドに従ってください。
