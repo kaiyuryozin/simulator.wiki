@@ -33,18 +33,23 @@ Welcome to the simulator wiki!
 
 ### [Steps for starting simulator in Unity Editor](https://github.com/lgsvl/simulator#steps-for-starting-simulator-in-unity-editor)
 
-1. Unity 2018.2.4をインストールします。   
-Windowsのリンク：https://unity3d.com/get-unity/download/archive
-Linuxのリンク（2018.2.4f1）：https://beta.unity3d.com/download/fe703c5165de/public_download.html
+1. Unity 2018.2.4をインストールします。    
+Windowsのリンク：https://unity3d.com/get-unity/download/archive  
+Linuxのリンク（2018.2.4f1）：https://beta.unity3d.com/download/fe703c5165de/public_download.html  
 
-1. Git LFSをインストールします（これはgit lfs installと同じくらい簡単です）。 このリポジトリにはいくつかの大きなファイルが含まれているので、Git LFSでクローン/アップロードを高速化します。 これはプロジェクトを複製するための要件であり、リポジトリがなければ適切に設定することはできません。
+1. [Git LFS](https://git-lfs.github.com/)をインストールします。  
+ このリポジトリにはいくつかの大きなファイルが含まれているので、[Git LFS](https://git-lfs.github.com/)でクローン/アップロードを高速化します。  
+これはこのプロジェクトのリポジトリを複製するための要件であり、[Git LFS](https://git-lfs.github.com/)がなければ適切に設定することはできません。
 
-1. Githubからこのリポジトリをクローン：   git clone https://github.com/lgsvl/simulator.git
+1. Githubからこのリポジトリをクローン：   git clone https://github.com/lgsvl/simulator.git  
 Unity Editorを開き、インストールされている場所に移動してUnity実行可能ファイルを起動します。
 
 1. 手順3でクローン作成したシミュレータプロジェクトを、シミュレータフォルダを選択して開きます。
 
-1. シミュレータを実行します。 [プロジェクト]パネルの左下にある[資産] - > [シーン]にナビゲートします。 次に、 "メニュー"（その隣にあるUnityアイコン付き）をダブルクリックしてシーンをロードします。 エディタの上部にある[再生]ボタンをクリックして、シミュレータを起動します。
+1. シミュレータを実行します。   
+Project panelの左下にある Assets->Scenes にナビゲートします。   
+次に、 "MENU"（その隣にあるUnityアイコン付き）をダブルクリックしてシーンをロードします。  
+エディタの上部にあるPlay buttonをクリックして、シミュレータを起動します。
 
 ![](https://github.com/lgsvl/simulator/raw/master/Docs/images/readme-editor-menu.png)  
 
