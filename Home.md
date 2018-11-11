@@ -18,7 +18,8 @@ Welcome to the simulator wiki!
 
 ## [Getting Started](https://github.com/lgsvl/simulator#getting-started)
 
-妥当なパフォーマンスとフレームレート（知覚に関連するタスク用）でシミュレータを実行するには、高性能のデスクトップが必要です。 以下は、シミュレータを高品質で実行するための推奨システムです。 私たちは現在、パフォーマンスの改善に取り組んでいます..
+　快適なパフォーマンスとフレームレート（知覚に関連するタスク用）でシミュレータを実行するには、高性能のデスクトップが必要です。　　
+以下は、高品質なシミュレータを実行するために必要な推奨システムです。 私たちは現在、パフォーマンスの改善に取り組んでいます..
 
 ### [Recommended system:]()
 
@@ -26,7 +27,9 @@ Welcome to the simulator wiki!
 * Nvidia GTX 1080
 * Windows 10 64 Bit  
 
-シミュレータの実行を開始する最も簡単な方法は、Unityでプロジェクトとして開き、Unity Editor内で実行することです。 それ以外の場合は、Unityプロジェクトをスタンドアロンの実行可能ファイルに構築できます。 現在、Windowsでシミュレータを実行すると、Linuxで実行するよりもパフォーマンスが向上します。
+　シミュレータの実行を開始する最も簡単な方法は、Unityでプロジェクトとして開き、Unity Editor内で実行することです。  
+それ以外の場合は、Unityプロジェクトをスタンドアロンの実行可能ファイルに構築できます。   
+現在、Windowsでシミュレータを実行すると、Linuxで実行するよりもパフォーマンスが向上します。
 
 ### [Steps for starting simulator in Unity Editor](https://github.com/lgsvl/simulator#steps-for-starting-simulator-in-unity-editor)
 
