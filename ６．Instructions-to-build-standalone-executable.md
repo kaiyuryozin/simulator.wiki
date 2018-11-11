@@ -43,7 +43,8 @@ Unity 2018.2.4f1をインストールしてください：[https://beta.unity3d.
 1. Run simulator from build/simulator Choose "Free Roaming" -> "DuckieDowntown" as map -> "Duckiebot-duckietown-ros1" as robot make sure it's connected, click "RUN" - make sure it's running, you can operate the robot
 ```
 build/simulatorから"Free Roaming" -> "DuckieDowntown"を選択、
-次に、map -> "Duckiebot-duckietown-ros1"を選択、ロボットが接続されていることを確認し、 "RUN"ボタンを押してください。
+次に、map -> "Duckiebot-duckietown-ros1"を選択、ロボットが接続されていることを確認し、 
+"RUN"ボタンを押してください。
  - それが実行されていることを確認後、ロボットを操作することができます
 ```
 1. rvizまたはrqt_image_viewを実行し、トピック "/simulator/camera_node/image/compressed"のイメージを参照してください。
